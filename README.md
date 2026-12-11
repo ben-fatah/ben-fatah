@@ -12,7 +12,7 @@ I build AI products end to end: data, models, back-end services, tests and deplo
 | **ILTIAM** (graduation project) | AI chronic-wound monitoring: image-quality gate, ArUco scale calibration, SegFormer-B2 segmentation, wound area in cm². Deployed on Oracle Cloud. | PyTorch, Django REST, Celery, Docker |
 | **[DFU segmentation benchmark](https://github.com/ben-fatah/ILTIAM-DFU-Benchmark)** | Code for my sole-author preprint *Do Diabetic Foot Ulcer Segmentation Models Generalize?* (U-Net, DeepLabV3+, SegFormer-B2 across datasets). | PyTorch, Python |
 | **[ReqGuard](https://github.com/ben-fatah/reqguard)** | Multi-agent LLM requirements reviewer, team of 2 · [live demo](https://reqguard.onrender.com) | Python, FastAPI, pytest |
-| **Nakhlah** | AI date-fruit marketplace with on-device date classification, team of 5 | Flutter, Firebase, ONNX Runtime |
+| **Nakhlah** | AI date-fruit marketplace with on-device date classification, team of 5 · [nakhlahsa.com](https://nakhlahsa.com) | Flutter, Firebase, ONNX Runtime |
 
 ### Tools I use
 
